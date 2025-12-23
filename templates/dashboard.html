@@ -53,7 +53,9 @@ endblock %} {% block content %}
   <div class="expenses-list">
     <h3>
       {% if selected_category %} 🔍 {{ selected_category }} Expenses
-      <a href="{{ url_for('dashboard') }}" class="btn-clear-filter">✕ Show All</a>
+      <a href="{{ url_for('dashboard') }}" class="btn-clear-filter"
+        >✕ Show All</a
+      >
       {% else %} 📋 All Expenses {% endif %}
     </h3>
     <table>
