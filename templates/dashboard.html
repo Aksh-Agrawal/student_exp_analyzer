@@ -1,24 +1,24 @@
 {% extends "base.html" %} {% block title %}Dashboard - Student Expense Tracker{%
 endblock %} {% block content %}
 <div class="dashboard">
-  <h2>Dashboard</h2>
+  <h2>📊 Dashboard Overview</h2>
 
   <!-- Summary Section -->
   <div class="summary-section">
     <div class="summary-card">
-      <h3>Total Spending</h3>
+      <h3>💵 Total Spending</h3>
       <p class="amount">₹{{ "%.2f"|format(total_spending) }}</p>
     </div>
 
     <div class="summary-card">
-      <h3>This Month</h3>
+      <h3>📅 This Month</h3>
       <p class="amount">₹{{ "%.2f"|format(monthly_total) }}</p>
     </div>
   </div>
 
   <!-- Category Summary -->
   <div class="category-summary">
-    <h3>Spending by Category</h3>
+    <h3>📂 Spending by Category</h3>
     <table>
       <thead>
         <tr>
@@ -52,9 +52,9 @@ endblock %} {% block content %}
   <!-- All Expenses -->
   <div class="expenses-list">
     <h3>
-      {% if selected_category %} {{ selected_category }} Expenses
-      <a href="{{ url_for('dashboard') }}" class="btn-clear-filter">Show All</a>
-      {% else %} All Expenses {% endif %}
+      {% if selected_category %} 🔍 {{ selected_category }} Expenses
+      <a href="{{ url_for('dashboard') }}" class="btn-clear-filter">✕ Show All</a>
+      {% else %} 📋 All Expenses {% endif %}
     </h3>
     <table>
       <thead>
